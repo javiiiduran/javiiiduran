@@ -2,7 +2,7 @@
 <!--                       BANNER SUPERIOR                          -->
 <!-- ============================================================= -->
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Javier%20Duran&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20Developer%20%7C%20Cybersecurity%20Analyst&descSize=18&descAlignY=58"
+  src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Javier%20Duran&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20Developer%20%7C%20Cybersecurity%20Specialist&descSize=18&descAlignY=58"
   width="100%"
 />
 
@@ -11,7 +11,7 @@
 <!-- ============================================================= -->
 <p align="center">
   <a href="https://github.com/javiiiduran">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=600&lines=%F0%9F%92%BB%20Desarrollador%20Web%20Fullstack;%F0%9F%94%90%20Analista%20de%20Ciberseguridad;%F0%9F%90%8D%20Python%20%C2%B7%20FastAPI%20%C2%B7%20Docker;%F0%9F%9B%A1%EF%B8%8F%20Arquitecturas%20Secure%20by%20Design;%F0%9F%A4%96%20Integrando%20IA%20en%20flujos%20reales" alt="typing animation"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=600&lines=%F0%9F%92%BB%20Fullstack%20Developer;%F0%9F%94%90%20Cybersecurity%20Specialist;%F0%9F%90%8D%20Python%20%C2%B7%20FastAPI%20%C2%B7%20Docker;%F0%9F%9B%A1%EF%B8%8F%20Secure%20by%20Design;%F0%9F%A4%96%20Integrando%20IA%20en%20flujos%20reales" alt="typing animation"/>
   </a>
 </p>
 
@@ -80,10 +80,10 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Anthropic_Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"/>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI"/>
+  <img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
+  <img src="https://img.shields.io/badge/Gemini-886FBF?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
+  <img src="https://img.shields.io/badge/Perplexity-1FB8CD?style=for-the-badge&logo=perplexity&logoColor=white" alt="Perplexity"/>
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
 </p>
 
@@ -143,8 +143,19 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/javiiiduran/honeypot-api">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=javiiiduran&repo=honeypot-api&theme=tokyonight&hide_border=true" alt="honeypot-api"/>
+  </a>
+  <a href="https://github.com/javiiiduran/RestApi">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=javiiiduran&repo=RestApi&theme=tokyonight&hide_border=true" alt="RestApi"/>
+  </a>
+</p>
+
 - 🧠 [**THREATLOG-DETECTOR**](https://github.com/javiiiduran/THREATLOG-DETECTOR) — Ciberseguridad + IA para detección de anomalías en logs.
 - 🛡️ [**Sistema basado en roles con protección avanzada**](https://github.com/javiiiduran/SISTEMA-BASADO-EN-ROLES-CON-PROTECCION-AVANZADA) — Sistema con parámetros de protección contra accesos no autorizados.
+- 🍯 [**honeypot-api**](https://github.com/javiiiduran/honeypot-api) — API honeypot para registrar y analizar intentos de acceso maliciosos.
+- 🔗 [**RestApi**](https://github.com/javiiiduran/RestApi) — API REST de ejemplo / base para servicios backend.
 
 <br/>
 

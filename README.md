@@ -31,7 +31,7 @@
 <!-- ============================================================= -->
 ## 🧠 Sobre mí
 
-- 💻 **Técnico Superior en Informática** — Desarrollador Web Fullstack
+- 💻 **Técnico Superior en Informática** — Fullstack Developer
 - 🐍 Enfocado en **Python, FastAPI, Docker y PostgreSQL**
 - 🔐 Especial interés en **Análisis y Explotación de Vulnerabilidades**
 - 🛡️ Apasionado por arquitecturas **secure by design**

@@ -2,7 +2,8 @@
 <!--                       BANNER SUPERIOR                          -->
 <!-- ============================================================= -->
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Fullstack%20Developer%20%7C%20Cybersecurity%20%26%20AI%20Specialist&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40"
+  src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12%2C20%2C24&height=220&section=header&text=Fullstack%20Developer%20%7C%20Cybersecurity%20%26%20AI%20Specialist&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40"
+  alt="Fullstack Developer | Cybersecurity & AI Specialist"
   width="100%"
 />
 
@@ -11,7 +12,7 @@
 <!-- ============================================================= -->
 <p align="center">
   <a href="https://github.com/javiiiduran">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=600&lines=%F0%9F%92%BB%20Fullstack%20Developer%20%7C%20Cybersecurity%20%26%20AI%20Specialist" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=800&lines=%F0%9F%92%BB%20Fullstack%20Developer%20%7C%20Cybersecurity%20%26%20AI%20Specialist" />
   </a>
 </p>
 
@@ -187,6 +188,6 @@
 </p>
 
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer"
+  src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12%2C20%2C24&height=120&section=footer"
   width="100%"
 />

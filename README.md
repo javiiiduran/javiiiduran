@@ -2,7 +2,7 @@
 <!--                       BANNER SUPERIOR                          -->
 <!-- ============================================================= -->
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Javier%20Duran&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20Developer%20%7C%20Cybersecurity & AI%20Specialist&descSize=18&descAlignY=58"
+  src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Fullstack%20Developer%20%7C%20Cybersecurity%20%26%20AI%20Specialist&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40"
   width="100%"
 />
 
@@ -11,7 +11,7 @@
 <!-- ============================================================= -->
 <p align="center">
   <a href="https://github.com/javiiiduran">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=600&lines=%F0%9F%92%BB%20Fullstack%20Developer;%F0%9F%94%90%20Cybersecurity%20Specialist;%F0%9F%90%8D%20Python%20%C2%B7%20FastAPI%20%C2%B7%20Docker;%F0%9F%9B%A1%EF%B8%8F%20Secure%20by%20Design;%F0%9F%A4%96%20Integrando%20IA%20en%20flujos%20reales" alt="typing animation"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=600&lines=%F0%9F%92%BB%20Fullstack%20Developer%20%7C%20Cybersecurity%20%26%20AI%20Specialist" />
   </a>
 </p>
 
@@ -153,7 +153,7 @@
 </p>
 
 - 🧠 [**THREATLOG-DETECTOR**](https://github.com/javiiiduran/THREATLOG-DETECTOR) — Ciberseguridad + IA para detección de anomalías en logs.
-- 🛡️ [**Sistema basado en roles con protección avanzada**](https://github.com/javiiiduran/SISTEMA-BASADO-EN-ROLES-CON-PROTECCION-AVANZADA) — Sistema con parámetros de protección contra accesos no autorizados.
+- 🛡️ [**Sistema basado en roles con protección avanzada**](https://github.com/javiiiduran/SISTEMA-BASADO-EN-ROLES-CON-PROTECCION-AVANZADA) — Sistema con parámetros de protección contra [...]
 - 🍯 [**honeypot-api**](https://github.com/javiiiduran/honeypot-api) — API honeypot para registrar y analizar intentos de acceso maliciosos.
 - 🔗 [**RestApi**](https://github.com/javiiiduran/RestApi) — API REST de ejemplo / base para servicios backend.
 

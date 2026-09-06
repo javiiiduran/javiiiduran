@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Javier Duran - Fullstack Developer, Cybersecurity and AI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080b14"/>
+      <stop offset="45%" stop-color="#131a2e"/>
+      <stop offset="100%" stop-color="#080b14"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00d9ff" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#00d9ff"/>
+      <stop offset="52%" stop-color="#38bdae"/>
+      <stop offset="82%" stop-color="#7aa2f7"/>
+      <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00d9ff" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#00d9ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#1b2540" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="gridMask"><rect width="1200" height="300" fill="url(#fade)"/></mask>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <g mask="url(#gridMask)"><rect width="1200" height="300" fill="url(#grid)"/></g>
+  <ellipse cx="140" cy="40" rx="440" ry="230" fill="url(#glowA)"/>
+  <ellipse cx="1080" cy="290" rx="420" ry="220" fill="url(#glowB)"/>
+
+  <g>
+    <circle cx="42" cy="40" r="6" fill="#ff5f57"/>
+    <circle cx="64" cy="40" r="6" fill="#febc2e"/>
+    <circle cx="86" cy="40" r="6" fill="#28c840">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="112" y="46" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" fill="#4d5c7d">javiiiduran@github: ~</text>
+  </g>
+
+  <text x="600" y="122" text-anchor="middle" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Consolas, monospace" font-size="19" letter-spacing="5" fill="#00d9ff">$ whoami</text>
+
+  <text x="600" y="196" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica Neue, Ubuntu, sans-serif" font-size="66" font-weight="700" letter-spacing="1" fill="#eaf2ff">Javier Dur&#225;n</text>
+
+  <rect x="380" y="219" width="440" height="4" rx="2" fill="url(#accent)">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="3.6s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="600" y="262" text-anchor="middle" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Consolas, monospace" font-size="17" letter-spacing="3.5" fill="#8ea0c0">FULLSTACK DEV &#183; CYBERSECURITY &#183; AI AUTOMATION</text>
+</svg>
